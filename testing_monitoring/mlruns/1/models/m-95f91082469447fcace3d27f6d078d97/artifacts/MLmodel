@@ -1,0 +1,24 @@
+artifact_path: file:c:/Users/samya.taqi/Desktop/SAMYATAQI/workshopPySpark-/testing_monitoring/mlruns/1/models/m-95f91082469447fcace3d27f6d078d97/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.14.7
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.10.0
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.1
+model_id: m-95f91082469447fcace3d27f6d078d97
+model_size_bytes: 2478554
+model_uuid: m-95f91082469447fcace3d27f6d078d97
+prompts: null
+run_id: c85fb2a0518744feb4aa65f2e935c3d4
+utc_time_created: '2026-12-11 08:30:45.318507'
